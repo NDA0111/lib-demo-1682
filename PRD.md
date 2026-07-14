@@ -390,7 +390,7 @@ Bảng dưới đây mô tả các phụ thuộc giữa các tính năng. Tính 
 - **Charts (for reports):** Recharts
 
 #### Backend
-- **Runtime:** Node.js (v18+)
+- **Runtime:** Node.js
 - **Framework:** Express.js
 - **Language:** JavaScript
 - **ORM:** Prisma
